@@ -1,0 +1,32 @@
+{
+  "project": "GTA6Aid",
+  "canonical_url": "https://gta6aid.com/100-percent-checklist",
+  "patch_verified": "1.0",
+  "total_requirements": 35,
+  "categories": [
+    {
+      "id": "story",
+      "name": "Story Missions",
+      "weight_percent": 55,
+      "tracker_url": "https://gta6aid.com/missions"
+    },
+    {
+      "id": "collectibles_strangers",
+      "name": "Strangers, Freaks & Collectibles",
+      "weight_percent": 20,
+      "tracker_url": "https://gta6aid.com/100-percent-checklist"
+    },
+    {
+      "id": "world_events",
+      "name": "Leonida World Events, Robberies & Safehouses",
+      "weight_percent": 15,
+      "tracker_url": "https://gta6aid.com/map-icons"
+    },
+    {
+      "id": "activities",
+      "name": "Activities, Sports & Street Races",
+      "weight_percent": 10,
+      "tracker_url": "https://gta6aid.com/100-percent-checklist"
+    }
+  ]
+}
