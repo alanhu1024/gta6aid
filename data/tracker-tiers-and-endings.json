@@ -1,0 +1,54 @@
+{
+  "game": "Grand Theft Auto VI (Patch 1.0)",
+  "source": "https://gta6aid.com",
+  "vehicleTrackerTiers": [
+    {
+      "tier": "no-tracker",
+      "label": "No Tracker",
+      "rule": "Register immediately at Pay 'n' Spray from Chapter 2 onward.",
+      "examples": [
+        "Truffade Andrew Node's Thrax",
+        "Progen Black Widow Emerus",
+        "Pegassi Charred Toros",
+        "Vanessa's Pfister Growler"
+      ]
+    },
+    {
+      "tier": "standard",
+      "label": "Standard Tracker (Yellow)",
+      "rule": "Unlock Key Cloner via Randy's Chapter 3 starter job (Granforma Zorrusso in south Ocean Beach).",
+      "examples": [
+        "Ocelot Jugular",
+        "Bravado Banshee",
+        "Gallivanter Baller ST-D"
+      ]
+    },
+    {
+      "tier": "advanced",
+      "label": "Advanced Tracker (Red)",
+      "rule": "Complete Randy's Chapter 4 Declasse Mamba GT contract on south Leaf Links to strip Advanced Trackers at Pay 'n' Spray.",
+      "examples": [
+        "Grotti Itali RSX",
+        "Buckingham Jubilee",
+        "'96 Pegassi Infernus",
+        "Dante's Vitello"
+      ]
+    }
+  ],
+  "luxuryWatchesTotal": 34,
+  "canSellLuxuryWatches": false,
+  "bestEndingRequirements": {
+    "protectiveCustody": "Shoot M\u00e9ndez (R2/RT) to unlock the Bridge finale",
+    "bridgePrompt": "Swim for It (Triangle/Y + Exit)",
+    "relationshipTier": "4/4 Hot Together",
+    "criminalProfile": "Level 1 Professional or Level 2 Hardened (avoid Psycho/Irredeemable)",
+    "buckMeFamilySavings": "$2,000,000 cap"
+  },
+  "interactiveTools": {
+    "vehicles": "https://gta6aid.com/vehicles",
+    "watches": "https://gta6aid.com/watches",
+    "endings": "https://gta6aid.com/endings",
+    "checklist100": "https://gta6aid.com/100-percent-checklist",
+    "safeCodes": "https://gta6aid.com/safe-codes"
+  }
+}
