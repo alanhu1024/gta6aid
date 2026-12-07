@@ -29,3 +29,8 @@ GTA6Aid is a fast, zero-account, privacy-first companion web app built for one-h
 ## License
 
 MIT License — Documentation & open schemas are open source. *Grand Theft Auto VI* and related marks belong to Rockstar Games / Take-Two Interactive Software, Inc.
+
+## Printable Quick-Reference Mirrors
+
+- **GTA 6 No-Tracker Supercars, Frunk Storage, 34 Watches & Safe Codes Sheet:** https://telegra.ph/GTA-6-No-Tracker-Supercars-Frunk-Storage-34-Luxury-Watches--Safe-Codes-Reference-12-07
+- **v1.2.0 Consolidated Release Notes:** https://github.com/alanhu1024/gta6aid/releases/tag/v1.2.0
