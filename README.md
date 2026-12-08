@@ -34,3 +34,5 @@ MIT License — Documentation & open schemas are open source. *Grand Theft Auto 
 
 - **GTA 6 No-Tracker Supercars, Frunk Storage, 34 Watches & Safe Codes Sheet:** https://telegra.ph/GTA-6-No-Tracker-Supercars-Frunk-Storage-34-Luxury-Watches--Safe-Codes-Reference-12-07
 - **v1.2.0 Consolidated Release Notes:** https://github.com/alanhu1024/gta6aid/releases/tag/v1.2.0
+- **Interactive HTML5 Mini-Checklist on itch.io:** https://alanhu1024.itch.io/gta6aid
+- **Astro 5 Programmatic SEO Architecture Case Study (Hashnode):** https://alanhu1024.hashnode.dev/why-consolidating-45-thin-programmatic-pages-improved-our-astro-5-gaming-tool-s-google-indexing
